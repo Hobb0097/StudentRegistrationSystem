@@ -4,4 +4,4 @@ A simple web-based Student Registration System developed as part of a Git and Gi
 
 ## Project Description
 
-This project demonstrates the use of Git and GitHub for managing a web development project.
+The Student Registration System is a web application that provides students with a simple registration and login interface.

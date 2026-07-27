@@ -4,4 +4,4 @@ A simple web-based Student Registration System developed as part of a Git and Gi
 
 ## Project Description
 
-The Student Registration System is a web-based application designed to simplify student registration and management.
+The Student Registration System is a web-based application designed to simplify student registration and management while providing students with a simple registration and login interface.

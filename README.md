@@ -20,11 +20,13 @@ of Git and GitHub for version control and collaborative software development.
 
 ## Folder Structure
 
+```text
 StudentRegistrationSystem/
 │
 ├── index.html
 ├── style.css
 └── README.md
+```
 
 ## Technologies Used
 
